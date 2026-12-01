@@ -1,0 +1,122 @@
+{
+  "_lang": "en",
+  "_label": "English",
+  "charter.sectionTitle": "Service Charter",
+  "charter.sectionSubtitle": "Citizens' Service Delivery Charter — our commitments to students, staff, and stakeholders",
+  "charter.ministry": "Ministry of Education",
+  "charter.stateDept": "State Department for Technical, Vocational Education and Training",
+  "charter.college": "Kigumo Technical and Vocational College",
+  "charter.address": "PO BOX 5-10203, KIGUMO \u00a0 TEL: +254 769 394 273 \u00a0 EMAIL: KIGUMOTVC@GMAIL.COM",
+  "charter.titleBar": "Citizens' Service Delivery Charter",
+  "charter.col.sno": "S/No",
+  "charter.col.service": "Service/Good",
+  "charter.col.requirements": "Requirements to obtain Service/Good",
+  "charter.col.cost": "Cost of Service/Good (If Any)",
+  "charter.col.timeline": "Timeline",
+  "charter.toggle.en": "English",
+  "charter.toggle.sw": "Kiswahili",
+  "charter.audio.play": "Play audio narration for {category}",
+  "charter.audio.pause": "Pause audio narration for {category}",
+  "charter.audio.unavailable": "Audio narration not yet available",
+  "charter.commitment": "WE ARE COMMITTED TO COURTESY AND EXCELLENCE IN SERVICE DELIVERY",
+  "charter.commitmentSub": "Any service / good rendered that does not conform to the above standards or any officer who does not live up to commitment to courtesy and excellence in Service Delivery should be reported to both of the following:",
+  "charter.contacts.college.name": "The Principal, Kigumo Technical and Vocational College,",
+  "charter.contacts.college.address": "P.O Box 5-10203 Kigumo.",
+  "charter.contacts.college.tel": "Tel: +254 769 394 273.",
+  "charter.contacts.college.email": "Email: kigumotvc@gmail.com",
+  "charter.contacts.caj.name": "The Commission Secretary/Chief Executive Officer,",
+  "charter.contacts.caj.line1": "Commission on Administrative Justice, 2nd Floor,",
+  "charter.contacts.caj.line2": "West End Towers, Waiyaki Way, Nairobi,",
+  "charter.contacts.caj.line3": "P.O Box 20414-00200 Nairobi.",
+  "charter.contacts.caj.tel": "Tel: +254(0)20 2270000 / 0800 221 349 (Toll Free).",
+  "charter.contacts.caj.email": "Email: info@ombudsman.go.ke",
+  "charter.quality": "Quality Service is Your Right",
+  "charter.categories": [
+    {
+      "id": "general",
+      "label": "General Service",
+      "audioSrc": "assets/audio/charter-general-en.mp3",
+      "rows": [
+        { "sno": 1,  "service": "Inquiries (Principal's Office)",                                     "requirements": "Registration at the gate, visit/call to secretary's desk",                                                                                                                                                                                                                                                                                                                                              "cost": "Free", "timeline": "Immediate"                               },
+        { "sno": 2,  "service": "Response to phone calls (Landline or any other official line)",       "requirements": "Phone call",                                                                                                                                                                                                                                                                                                                                                                                         "cost": "Free", "timeline": "15 seconds"                              },
+        { "sno": 3,  "service": "Response to enquiry by walk-in clients",                              "requirements": "Walk-in and make the enquiry",                                                                                                                                                                                                                                                                                                                                                                       "cost": "Free", "timeline": "1 minute"                                },
+        { "sno": 4,  "service": "Response to correspondence",                                          "requirements": "Written correspondence (letters)|Email and social media (X (Twitter), Facebook &amp; YouTube)",                                                                                                                                                                                                                                                                                                       "cost": "Free|Free", "timeline": "5 working days|1 working day"       },
+        { "sno": 5,  "service": "Processing of request for information",                               "requirements": "Make a request for information",                                                                                                                                                                                                                                                                                                                                                                     "cost": "Free", "timeline": "21 days"                                 }
+      ]
+    },
+    {
+      "id": "academics",
+      "label": "Academics",
+      "audioSrc": "assets/audio/charter-academics-en.mp3",
+      "rows": [
+        { "sno": 6,  "service": "Admission of new students",                                           "requirements": "Duly filled admission form",                                                                                                                                                                                                                                                                                                                                                                         "cost": "Free", "timeline": "1 day"                                   },
+        { "sno": 7,  "service": "Orientation &amp; induction of students",                             "requirements": "New students",                                                                                                                                                                                                                                                                                                                                                                                       "cost": "Free", "timeline": "Within 2 weeks"                          },
+        { "sno": 8,  "service": "Registration of continuing students",                                 "requirements": "Payment of specified fees",                                                                                                                                                                                                                                                                                                                                                                         "cost": "Free", "timeline": "1 day"                                   },
+        { "sno": 9,  "service": "Teaching",                                                            "requirements": "Duly registered student, student's availability",                                                                                                                                                                                                                                                                                                                                                   "cost": "Free", "timeline": "As per academic timetable"               },
+        { "sno": 10, "service": "Notification for collection of national certificates",                "requirements": "Receipt of national certificate from KNEC/KASNEB/CDACC/NITA",                                                                                                                                                                                                                                                                                                                                       "cost": "Free", "timeline": "Within 2 weeks"                          },
+        { "sno": 11, "service": "Library services",                                                    "requirements": "Library card",                                                                                                                                                                                                                                                                                                                                                                                       "cost": "Free", "timeline": "Immediate"                               },
+        { "sno": 12, "service": "Industrial attachment placement facilitation",                        "requirements": "Course requirement, attachment fee",                                                                                                                                                                                                                                                                                                                                                                 "cost": "Free", "timeline": "At least 3 months to commencement"       }
+      ]
+    },
+    {
+      "id": "welfare",
+      "label": "Student Welfare",
+      "audioSrc": "assets/audio/charter-welfare-en.mp3",
+      "rows": [
+        { "sno": 13, "service": "Guidance and counselling",                                            "requirements": "Client availability",                                                                                                                                                                                                                                                                                                                                                                                 "cost": "Free", "timeline": "Immediate"                               },
+        { "sno": 14, "service": "Accommodation",                                                       "requirements": "Payment of specified fees",                                                                                                                                                                                                                                                                                                                                                                         "cost": "Free", "timeline": "1 day"                                   }
+      ]
+    },
+    {
+      "id": "exams",
+      "label": "Examinations",
+      "audioSrc": "assets/audio/charter-exams-en.mp3",
+      "rows": [
+        { "sno": 15, "service": "Internal exams",                                                      "requirements": "Exam card",                                                                                                                                                                                                                                                                                                                                                                                         "cost": "Free", "timeline": "1 day"                                   },
+        { "sno": 16, "service": "Registration for external examinations",                              "requirements": "Examination body requirements",                                                                                                                                                                                                                                                                                                                                                                     "cost": "Free", "timeline": "1 day"                                   },
+        { "sno": 17, "service": "Issuance of academic transcripts",                                    "requirements": "Meet certification requirement clearance",                                                                                                                                                                                                                                                                                                                                                           "cost": "Free", "timeline": "1 day"                                   }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Finance/Procurement",
+      "audioSrc": "assets/audio/charter-finance-en.mp3",
+      "rows": [
+        { "sno": 18, "service": "Remittance of statutory deductions",                                  "requirements": "As per legal requirements",                                                                                                                                                                                                                                                                                                                                                                         "cost": "Free", "timeline": "Within 1 month"                          },
+        { "sno": 19, "service": "Sale of tender documents",                                            "requirements": "Payment of specified fees",                                                                                                                                                                                                                                                                                                                                                                         "cost": "Free", "timeline": "1 day"                                   },
+        { "sno": 20, "service": "Processing of tenders",                                               "requirements": "Submit bids for goods and services",                                                                                                                                                                                                                                                                                                                                                               "cost": "Free", "timeline": "90 days"                                 },
+        { "sno": 21, "service": "Notification of successful and unsuccessful bidders",                 "requirements": "Access e-procurement portal for notification",                                                                                                                                                                                                                                                                                                                                                     "cost": "Free", "timeline": "1 working day"                           },
+        { "sno": 22, "service": "Public participation policy-making process",                          "requirements": "Familiarization with issues and active participation",                                                                                                                                                                                                                                                                                                                                             "cost": "Free", "timeline": "1 day"                                   },
+        { "sno": 23, "service": "Payments for goods and services received",                            "requirements": "LPO/Invoice/Certificate of completion/Goods/Services received",                                                                                                                                                                                                                                                                                                                                   "cost": "Free", "timeline": "60 days from the date of receipt of the invoice" },
+        { "sno": 24, "service": "Disposal of obsolete stores",                                        "requirements": "Submission of bids",                                                                                                                                                                                                                                                                                                                                                                               "cost": "Free", "timeline": "60 days from the date of advertisement"  }
+      ]
+    },
+    {
+      "id": "hr",
+      "label": "Human Resource",
+      "audioSrc": "assets/audio/charter-hr-en.mp3",
+      "rows": [
+        { "sno": 25, "service": "Issuance of official receipts",                                       "requirements": "Evidence of payment",                                                                                                                                                                                                                                                                                                                                                                               "cost": "Free", "timeline": "Immediate"                               },
+        { "sno": 26, "service": "Recruitment of staff",                                                "requirements": "Make formal application based on the advert",                                                                                                                                                                                                                                                                                                                                                     "cost": "Free", "timeline": "90 days"                                 },
+        { "sno": 27, "service": "Registration of supplier",                                            "requirements": "Duly filled application form/Company profile/Certificate of Incorporation/Registration PIN/Certificate/Valid Tax Compliance Certificate/Exemption/Original Bank Statement/Copy of Certificate of Registration with relevant regulatory bodies/Non-refundable fee payment receipt, Copies of annual return forms filed by a company registry, National ID/Passport",                                "cost": "Free", "timeline": "14 working days"                          }
+      ]
+    },
+    {
+      "id": "csr",
+      "label": "Corporate Social Responsibility",
+      "audioSrc": "assets/audio/charter-csr-en.mp3",
+      "rows": [
+        { "sno": 28, "service": "Use of playing fields",                                               "requirements": "Request letter",                                                                                                                                                                                                                                                                                                                                                                                   "cost": "Free", "timeline": "Upon availability"                       }
+      ]
+    },
+    {
+      "id": "complaints",
+      "label": "Handling of Public Complaints",
+      "audioSrc": "assets/audio/charter-complaints-en.mp3",
+      "rows": [
+        { "sno": 29, "service": "Response to public complaint and grievances",                         "requirements": "Make complaint",                                                                                                                                                                                                                                                                                                                                                                                   "cost": "Free", "timeline": "1 working day"                           },
+        { "sno": 30, "service": "Resolution of complaints",                                            "requirements": "Make a verbal or written complaint",                                                                                                                                                                                                                                                                                                                                                             "cost": "Free", "timeline": "14 working days"                         }
+      ]
+    }
+  ]
+}

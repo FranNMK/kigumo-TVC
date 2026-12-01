@@ -1,0 +1,123 @@
+{
+  "_lang": "sw",
+  "_label": "Kiswahili",
+  "_status": "NEEDS_HUMAN_REVIEW — machine-assisted translation sourced from official Swahili charter document (docs/tt.html). Must be reviewed by a qualified Swahili government-language editor before publication.",
+  "charter.sectionTitle": "Mkataba wa Huduma",
+  "charter.sectionSubtitle": "Mkataba wa Utoaji Huduma kwa Wananchi — ahadi zetu kwa wanafunzi, wafanyakazi, na wadau",
+  "charter.ministry": "Wizara ya Elimu",
+  "charter.stateDept": "Idara ya Jimbo ya Elimu ya Ufundi, Elimu na Mafunzo ya Ufundi",
+  "charter.college": "Chuo cha Ufundi na Ufundi Kigumo",
+  "charter.address": "S.L.P 5-10203, KIGUMO \u00a0 SIMU: +254 769 394 273 \u00a0 BARUA PEPE: KIGUMOTVC@GMAIL.COM",
+  "charter.titleBar": "Mkataba wa Utoaji Huduma kwa Wananchi",
+  "charter.col.sno": "Nambari ya mfululizo",
+  "charter.col.service": "Huduma/Nzuri",
+  "charter.col.requirements": "Mahitaji ya kupata Huduma/Nzuri",
+  "charter.col.cost": "Gharama ya Huduma/Nzuri (Ikiwa Ipo)",
+  "charter.col.timeline": "Muda Matumizi",
+  "charter.toggle.en": "English",
+  "charter.toggle.sw": "Kiswahili",
+  "charter.audio.play": "Cheza masimulizi ya sauti ya {category}",
+  "charter.audio.pause": "Simamisha masimulizi ya sauti ya {category}",
+  "charter.audio.unavailable": "Masimulizi ya sauti bado hayapatikani",
+  "charter.commitment": "TUMEJITOLEA KWA UAMINIFU NA UBORA KATIKA UTOAJI HUDUMA",
+  "charter.commitmentSub": "Huduma/kitu chochote kinachotolewa ambacho hakiendani na viwango vilivyo hapo juu au afisa yeyote ambaye haishi kulingana na ahadi ya heshima na ubora katika Utoaji wa Huduma unapaswa kuripotiwa kwa wote wawili wafuatao:",
+  "charter.contacts.college.name": "Mkurugenzi Mkuu, Chuo cha Ufundi na Ufundi Kigumo,",
+  "charter.contacts.college.address": "S.L.P 5-10203 Kigumo.",
+  "charter.contacts.college.tel": "Simu: +254 769 394 273.",
+  "charter.contacts.college.email": "Barua pepe: kigumotvc@gmail.com",
+  "charter.contacts.caj.name": "Katibu wa Tume/Afisa Mkuu Mtendaji,",
+  "charter.contacts.caj.line1": "Tume ya Haki ya Utawala, Ghorofa ya 2,",
+  "charter.contacts.caj.line2": "Minara ya West End, Waiyaki Way, Nairobi,",
+  "charter.contacts.caj.line3": "Sanduku la Posta 20414-00200 Nairobi.",
+  "charter.contacts.caj.tel": "Simu: +254(0)20 2270000 / 0800 221 349 (Simu ya Bure).",
+  "charter.contacts.caj.email": "Barua pepe: info@ombudsman.go.ke",
+  "charter.quality": "Huduma Bora ni Haki Yako",
+  "charter.categories": [
+    {
+      "id": "general",
+      "label": "Huduma ya Jumla",
+      "audioSrc": "assets/audio/charter-general-sw.mp3",
+      "rows": [
+        { "sno": 1,  "service": "Maswali (Ofisi Kubwa ya Shule)",                                     "requirements": "Usajili kwenye lango, tembelea/piga simu dawati la katibu",                                                                                                                                                                                                                                                                                                                                              "cost": "Bure", "timeline": "Papo hapo"                               },
+        { "sno": 2,  "service": "Majibu ya simu (Simu ya mezani au laini nyingine yoyote rasmi)",      "requirements": "Simu",                                                                                                                                                                                                                                                                                                                                                                                               "cost": "Bure", "timeline": "Sekunde 15"                              },
+        { "sno": 3,  "service": "Jibu la swali kutoka kwa wateja wa kawaida",                          "requirements": "Ingia na ufanye uchunguzi",                                                                                                                                                                                                                                                                                                                                                                         "cost": "Bure", "timeline": "Dakika 1"                                },
+        { "sno": 4,  "service": "Jibu kwa mawasiliano",                                                "requirements": "Mawasiliano ya maandishi (barua)|Barua pepe na mitandao ya kijamii (X (Twitter), Facebook na YouTube)",                                                                                                                                                                                                                                                                                                "cost": "Bure|Bure", "timeline": "Siku 5 za kazi|Siku 1 ya kazi"      },
+        { "sno": 5,  "service": "Kushughulikia maombi ya taarifa",                                     "requirements": "Omba taarifa",                                                                                                                                                                                                                                                                                                                                                                                       "cost": "Bure", "timeline": "Siku 21"                                 }
+      ]
+    },
+    {
+      "id": "academics",
+      "label": "Kitaaluma",
+      "audioSrc": "assets/audio/charter-academics-sw.mp3",
+      "rows": [
+        { "sno": 6,  "service": "Uandikishaji wa wanafunzi wapya",                                     "requirements": "Fomu ya kujiunga iliyojazwa ipasavyo",                                                                                                                                                                                                                                                                                                                                                               "cost": "Bure", "timeline": "Siku 1"                                  },
+        { "sno": 7,  "service": "Mwelekeo na uhamasishaji wa wanafunzi",                               "requirements": "Wanafunzi wapya",                                                                                                                                                                                                                                                                                                                                                                                   "cost": "Bure", "timeline": "Ndani ya wiki 2"                         },
+        { "sno": 8,  "service": "Usajili wa wanafunzi wanaoendelea",                                   "requirements": "Malipo ya ada maalum",                                                                                                                                                                                                                                                                                                                                                                             "cost": "Bure", "timeline": "Siku 1"                                  },
+        { "sno": 9,  "service": "Kufundisha",                                                          "requirements": "Mwanafunzi aliyesajiliwa ipasavyo, upatikanaji wa mwanafunzi",                                                                                                                                                                                                                                                                                                                                     "cost": "Bure", "timeline": "Kulingana na ratiba ya masomo"           },
+        { "sno": 10, "service": "Arifa ya ukusanyaji wa vyeti vya kitaifa",                            "requirements": "Kupokea cheti cha kitaifa kutoka KNEC/KASNEB/CDACC/NITA",                                                                                                                                                                                                                                                                                                                                           "cost": "Bure", "timeline": "Ndani ya wiki 2"                         },
+        { "sno": 11, "service": "Huduma za maktaba",                                                   "requirements": "Kadi ya maktaba",                                                                                                                                                                                                                                                                                                                                                                                   "cost": "Bure", "timeline": "Papo hapo"                               },
+        { "sno": 12, "service": "Uwezeshaji wa uwekaji wa viambatisho vya viwandani",                  "requirements": "Mahitaji ya kozi, ada ya kiambatisho",                                                                                                                                                                                                                                                                                                                                                             "cost": "Bure", "timeline": "Angalau miezi 3 kabla ya kuanza"         }
+      ]
+    },
+    {
+      "id": "welfare",
+      "label": "Ustawi wa Wanafunzi",
+      "audioSrc": "assets/audio/charter-welfare-sw.mp3",
+      "rows": [
+        { "sno": 13, "service": "Mwongozo na ushauri nasaha",                                          "requirements": "Upatikanaji wa mteja",                                                                                                                                                                                                                                                                                                                                                                             "cost": "Bure", "timeline": "Papo hapo"                               },
+        { "sno": 14, "service": "Malazi",                                                              "requirements": "Malipo ya ada maalum",                                                                                                                                                                                                                                                                                                                                                                             "cost": "Bure", "timeline": "Siku 1"                                  }
+      ]
+    },
+    {
+      "id": "exams",
+      "label": "Mitihani",
+      "audioSrc": "assets/audio/charter-exams-sw.mp3",
+      "rows": [
+        { "sno": 15, "service": "Mitihani ya ndani",                                                   "requirements": "Kadi ya mtihani",                                                                                                                                                                                                                                                                                                                                                                                   "cost": "Bure", "timeline": "Siku 1"                                  },
+        { "sno": 16, "service": "Usajili wa mitihani ya nje",                                          "requirements": "Mahitaji ya chombo cha uchunguzi",                                                                                                                                                                                                                                                                                                                                                                 "cost": "Bure", "timeline": "Siku 1"                                  },
+        { "sno": 17, "service": "Utoaji wa nakala za kitaaluma",                                       "requirements": "Kibali cha kuidhinishwa kwa sharti la uidhinishaji",                                                                                                                                                                                                                                                                                                                                               "cost": "Bure", "timeline": "Siku 1"                                  }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Fedha/Ununuzi",
+      "audioSrc": "assets/audio/charter-finance-sw.mp3",
+      "rows": [
+        { "sno": 18, "service": "Uwasilishaji wa makato ya kisheria",                                  "requirements": "Kulingana na mahitaji ya kisheria",                                                                                                                                                                                                                                                                                                                                                                 "cost": "Bure", "timeline": "Ndani ya mwezi 1"                        },
+        { "sno": 19, "service": "Uuzaji wa hati za zabuni",                                            "requirements": "Malipo ya ada maalum",                                                                                                                                                                                                                                                                                                                                                                             "cost": "Bure", "timeline": "Siku moja"                               },
+        { "sno": 20, "service": "Usindikaji wa zabuni",                                                "requirements": "Wasilisha zabuni za bidhaa na huduma",                                                                                                                                                                                                                                                                                                                                                             "cost": "Bure", "timeline": "Siku 90"                                 },
+        { "sno": 21, "service": "Arifa ya wazabuni waliofanikiwa na walioshindwa",                     "requirements": "Fikia lango la ununuzi wa kielektroniki kwa arifa",                                                                                                                                                                                                                                                                                                                                               "cost": "Bure", "timeline": "Siku 1 ya kazi"                          },
+        { "sno": 22, "service": "Mchakato wa kutengeneza sera za ushiriki wa umma",                    "requirements": "Kuzoea masuala na ushiriki hai",                                                                                                                                                                                                                                                                                                                                                                   "cost": "Bure", "timeline": "Siku 1"                                  },
+        { "sno": 23, "service": "Malipo ya bidhaa na huduma zilizopokelewa",                           "requirements": "LPO/Ankara/Cheti cha kukamilisha/Bidhaa/Huduma zilizopokelewa",                                                                                                                                                                                                                                                                                                                                   "cost": "Bure", "timeline": "Siku 60 kuanzia tarehe ya kupokea ankara" },
+        { "sno": 24, "service": "Utupaji wa maduka yaliyopitwa na wakati",                             "requirements": "Uwasilishaji wa zabuni",                                                                                                                                                                                                                                                                                                                                                                           "cost": "Bure", "timeline": "Siku 60 kuanzia tarehe ya tangazo"       }
+      ]
+    },
+    {
+      "id": "hr",
+      "label": "Rasilimali za Watu",
+      "audioSrc": "assets/audio/charter-hr-sw.mp3",
+      "rows": [
+        { "sno": 25, "service": "Utoaji wa risiti rasmi",                                              "requirements": "Uthibitisho wa malipo",                                                                                                                                                                                                                                                                                                                                                                             "cost": "Bure", "timeline": "Papo hapo"                               },
+        { "sno": 26, "service": "Kuajiri wafanyakazi",                                                 "requirements": "Tuma maombi rasmi kulingana na tangazo",                                                                                                                                                                                                                                                                                                                                                           "cost": "Bure", "timeline": "Siku 90"                                 },
+        { "sno": 27, "service": "Usajili wa wasambazaji",                                              "requirements": "Fomu ya maombi iliyojazwa ipasavyo/Wasifu wa Kampuni/Cheti cha Usajili/PIN Cheti/Cheti Halali cha Uzingatiaji wa Kodi/Misamaha/Taarifa Asili ya Benki/Nakala ya Cheti cha Usajili na vyombo husika vya udhibiti/Risiti ya ada isiyorejeshwa, Nakala za fomu za marejesho ya kila mwaka zilizowasilishwa na usajili wa kampuni, Kitambulisho cha Taifa/Pasipoti",                                     "cost": "Bure", "timeline": "Siku 14 za kazi"                         }
+      ]
+    },
+    {
+      "id": "csr",
+      "label": "Uwajibikaji wa Kijamii wa Kampuni",
+      "audioSrc": "assets/audio/charter-csr-sw.mp3",
+      "rows": [
+        { "sno": 28, "service": "Matumizi ya viwanja vya kuchezea",                                    "requirements": "Barua ya ombi",                                                                                                                                                                                                                                                                                                                                                                                     "cost": "Bure", "timeline": "Baada ya upatikanaji"                    }
+      ]
+    },
+    {
+      "id": "complaints",
+      "label": "Kushughulikia Malalamiko ya Umma",
+      "audioSrc": "assets/audio/charter-complaints-sw.mp3",
+      "rows": [
+        { "sno": 29, "service": "Kujibu malalamiko na malalamiko ya umma",                             "requirements": "Toa malalamiko",                                                                                                                                                                                                                                                                                                                                                                                   "cost": "Bure", "timeline": "Siku 1 ya kazi"                          },
+        { "sno": 30, "service": "Utatuzi wa malalamiko",                                               "requirements": "Toa malalamiko ya mdomo au maandishi",                                                                                                                                                                                                                                                                                                                                                           "cost": "Bure", "timeline": "Siku 14 za kazi"                         }
+      ]
+    }
+  ]
+}

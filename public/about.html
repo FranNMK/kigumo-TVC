@@ -520,6 +520,88 @@
           height: 50px;
         }
       }
+
+      /* ── Charter language toggle bar ── */
+      .charter-lang-bar {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+      }
+      .charter-lang-bar span {
+        font-size: 0.8rem;
+        color: #666;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .charter-lang-btn {
+        padding: 5px 16px;
+        border: 2px solid #1a7a1a;
+        border-radius: 20px;
+        background: #ffffff;
+        color: #1a7a1a;
+        font-size: 0.82rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.2s, color 0.2s;
+        line-height: 1.4;
+      }
+      .charter-lang-btn.active,
+      .charter-lang-btn:hover {
+        background: #1a7a1a;
+        color: #ffffff;
+      }
+      .charter-lang-btn:focus-visible {
+        outline: 3px solid #f5c518;
+        outline-offset: 2px;
+      }
+
+      /* ── Charter audio button ── */
+      .charter-audio-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        margin-left: 0.6rem;
+        padding: 3px 10px;
+        border: 1.5px solid #1a7a1a;
+        border-radius: 14px;
+        background: #ffffff;
+        color: #1a7a1a;
+        font-size: 0.75rem;
+        font-weight: 700;
+        cursor: pointer;
+        vertical-align: middle;
+        transition: background 0.2s, color 0.2s;
+        line-height: 1.4;
+      }
+      .charter-audio-btn:hover,
+      .charter-audio-btn[aria-pressed="true"] {
+        background: #1a7a1a;
+        color: #ffffff;
+      }
+      .charter-audio-btn:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+        border-color: #aaa;
+        color: #aaa;
+      }
+      .charter-audio-btn:focus-visible {
+        outline: 3px solid #f5c518;
+        outline-offset: 2px;
+      }
+      .audio-icon {
+        font-style: normal;
+        font-size: 0.72rem;
+      }
+
+      @media (max-width: 768px) {
+        .charter-lang-bar { gap: 0.4rem; }
+        .charter-lang-btn { font-size: 0.78rem; padding: 4px 12px; }
+        .charter-audio-btn { font-size: 0.7rem; padding: 2px 8px; }
+      }
     </style>
   </head>
 
@@ -560,41 +642,55 @@
     </section>
 
     <!-- ========== #charter - Citizens' Service Delivery Charter ========== -->
-    <section id="charter" style="background: #f8f9fa">
+    <section id="charter" lang="en" style="background: #f8f9fa">
       <div class="section-container">
-        <h2 class="section-title">Service Charter</h2>
-        <p class="section-subtitle">
+        <h2 class="section-title" id="charterSectionTitle">Service Charter</h2>
+        <p class="section-subtitle" id="charterSectionSubtitle">
           Citizens' Service Delivery Charter — our commitments to students, staff, and stakeholders
         </p>
+
+        <!-- Language toggle -->
+        <div class="charter-lang-bar" role="group" aria-label="Charter language">
+          <span>Language / Lugha:</span>
+          <button class="charter-lang-btn active"
+                  id="charterLangEn"
+                  data-lang="en"
+                  aria-pressed="true">English</button>
+          <button class="charter-lang-btn"
+                  id="charterLangSw"
+                  data-lang="sw"
+                  aria-pressed="false">Kiswahili</button>
+        </div>
 
         <div class="charter-doc">
           <!-- Official Header -->
           <div class="charter-header">
             <img src="assets/images/govlogo.png" alt="Kenya Government Coat of Arms" />
             <div class="charter-header-text">
-              <p class="ministry">Ministry of Education</p>
-              <p class="dept">State Department for Technical, Vocational Education and Training</p>
-              <p class="college">Kigumo Technical and Vocational College</p>
-              <p>PO BOX 5-10203, KIGUMO &nbsp; TEL: 0769 394 273 &nbsp; EMAIL: KIGUMOTVC@GMAIL.COM</p>
+              <p class="ministry"   id="charterMinistry">Ministry of Education</p>
+              <p class="dept"       id="charterStateDept">State Department for Technical, Vocational Education and Training</p>
+              <p class="college"    id="charterCollege">Kigumo Technical and Vocational College</p>
+              <p id="charterAddress">PO BOX 5-10203, KIGUMO &nbsp; TEL: +254 769 394 273 &nbsp; EMAIL: KIGUMOTVC@GMAIL.COM</p>
             </div>
             <img src="assets/images/kigumo tvc.png" alt="Kigumo TVC Logo" />
           </div>
 
-          <div class="charter-title-bar">Citizens' Service Delivery Charter</div>
+          <div class="charter-title-bar" id="charterTitleBar">Citizens' Service Delivery Charter</div>
 
           <div class="charter-table-wrapper">
             <table class="charter-table">
               <thead>
                 <tr>
-                  <th style="width:3%">S/No</th>
-                  <th style="width:22%">Service/Good</th>
-                  <th style="width:45%">Requirements to obtain Service/Good</th>
-                  <th style="width:15%">Cost of Service/Good (If Any)</th>
-                  <th style="width:15%">Timeline</th>
+                  <th style="width:3%"  id="charterColSno">S/No</th>
+                  <th style="width:22%" id="charterColService">Service/Good</th>
+                  <th style="width:45%" id="charterColRequirements">Requirements to obtain Service/Good</th>
+                  <th style="width:15%" id="charterColCost">Cost of Service/Good (If Any)</th>
+                  <th style="width:15%" id="charterColTimeline">Timeline</th>
                 </tr>
               </thead>
-              <tbody>
-                <!-- GENERAL SERVICE -->
+              <tbody id="charterTbody">
+                <!-- GENERAL SERVICE — rendered by charter-i18n.js -->
+                <!-- Static fallback for no-JS / crawlers -->
                 <tr class="category-row">
                   <td colspan="5">General Service</td>
                 </tr>
@@ -850,31 +946,31 @@
             </table>
           </div><!-- end charter-table-wrapper -->
 
-          <div class="charter-commitment">
+          <div class="charter-commitment" id="charterCommitment">
             WE ARE COMMITTED TO COURTESY AND EXCELLENCE IN SERVICE DELIVERY
           </div>
-          <p class="charter-commitment-sub">
+          <p class="charter-commitment-sub" id="charterCommitmentSub">
             Any service / good rendered that does not conform to the above standards or any officer who does not live up to commitment to courtesy and excellence in Service Delivery should be reported to both of the following:
           </p>
 
           <div class="charter-contacts">
-            <div>
-              <strong>The Principal Kigumo Technical and Vocational College,</strong><br>
+            <div id="charterContactCollege">
+              <strong>The Principal, Kigumo Technical and Vocational College,</strong><br>
               P.O Box 5-10203 Kigumo.<br>
-              Tel: +254 0769394273.<br>
-              Email: kigumotvc@gmail.com
+              Tel: +254 769 394 273.<br>
+              Email: <a href="mailto:kigumotvc@gmail.com">kigumotvc@gmail.com</a>
             </div>
-            <div>
+            <div id="charterContactCAJ">
               <strong>The Commission Secretary/Chief Executive Officer,</strong><br>
               Commission on Administrative Justice, 2<sup>nd</sup> Floor,<br>
               West End Towers, Waiyaki Way, Nairobi,<br>
               P.O Box 20414-00200 Nairobi.<br>
-              Tel: +254(0)20 2270000/0800221349 (Toll Free).<br>
-              Email: info@ombudsman.go.ke
+              Tel: +254(0)20 2270000 / 0800 221 349 (Toll Free).<br>
+              Email: <a href="mailto:info@ombudsman.go.ke">info@ombudsman.go.ke</a>
             </div>
           </div>
 
-          <div class="charter-quality">Quality Service is Your Right</div>
+          <div class="charter-quality" id="charterQuality">Quality Service is Your Right</div>
         </div><!-- end charter-doc -->
 
       </div>
@@ -1417,5 +1513,6 @@
     <script>
       buildNavbar("about");
     </script>
+    <script src="assets/js/charter-i18n.js" defer></script>
   </body>
 </html>
